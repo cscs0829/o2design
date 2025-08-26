@@ -23,11 +23,11 @@ const Footer = forwardRef<HTMLDivElement, FooterProps>(
             <h1 className="contact-title">LET&apos;S TALK</h1>
             <div className="contact-container ">
               <div className="email">
-                <UnderLineText>gbostudio@naver.com</UnderLineText>
+                <UnderLineText>contact@o2design.kr</UnderLineText>
               </div>
               <div className="contact-right-container">
                 <div className="contact-label">
-                  <p>GBO STUDIO</p>
+                  <p>o2design</p>
                   <p>OFFICE HOURS</p>
                 </div>
                 <div className="w-[1px] h-[51px] bg-black mx-[16px]"></div>
@@ -47,7 +47,7 @@ const Footer = forwardRef<HTMLDivElement, FooterProps>(
           </div>
         </div>
         <div className="container footer-bottom-container">
-          <div className="footer-botton-text">Copyright © 2025 GBO Studio</div>
+          <div className="footer-botton-text">Copyright © 2025 o2design</div>
           <div className="footer-bottom-menu">
             <StyledLink href="/" className="footer-bottom-menu-button">
               HOME

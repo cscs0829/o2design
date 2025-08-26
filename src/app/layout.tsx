@@ -23,7 +23,7 @@ export default function RootLayout({
             content="width=device-width, initial-scale=1.0"
           />
           <link rel="icon" href="/glogo.png" />
-          <title>GBO STUDIO</title>
+          <title>o2design</title>
         </head>
         <body className="relative overflow-x-hidden">
           {children}

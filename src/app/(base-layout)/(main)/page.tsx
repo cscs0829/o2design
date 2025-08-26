@@ -51,22 +51,22 @@ export default function Main() {
 
   const mainContents = [
     {
-      title: 'Design',
-      paragraph_first: 'intentional interaction',
-      paragraph_second: 'every element serves a purpose — no more, no less',
-      paragraph_third: 'minimal yet meaningful',
+      title: '첫인상을 디자인합니다',
+      paragraph_first: '단순한 정보 전달을 넘어,',
+      paragraph_second: '당신의 가치를 높이는 디자인을 만듭니다.',
+      paragraph_third: '기억에 남는 특별한 명함을 경험하세요.',
     },
     {
-      title: 'Devolop',
-      paragraph_first: 'code that lasts, not just functions',
-      paragraph_second: 'readable, reusable, reliable',
-      paragraph_third: 'we build clean, scalable code for the long run',
+      title: '당신만의 특별함을 담아',
+      paragraph_first: '고급스러운 재질과 섬세한 후가공,',
+      paragraph_second: '작은 디테일이 큰 차이를 만듭니다.',
+      paragraph_third: '세상에 단 하나뿐인 당신의 명함을 만들어보세요.',
     },
     {
-      title: 'Dovetail',
-      paragraph_first: 'planning, design, and development in perfect synergy',
-      paragraph_second: 'bridging creativity and technology',
-      paragraph_third: 'design and development, flowing as one',
+      title: '브랜딩의 시작, 명함',
+      paragraph_first: '명함은 당신의 비즈니스를 대표하는 얼굴입니다.',
+      paragraph_second: '일관된 브랜딩으로 신뢰를 더하세요.',
+      paragraph_third: '당신의 성공적인 비즈니스를 응원합니다.',
     },
   ];
 

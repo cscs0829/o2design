@@ -1,4 +1,4 @@
-# [gbostudio](https://gbostudio.vercel.app/)
+# o2design
 
 ### 개발 기간
 

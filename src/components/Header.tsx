@@ -74,7 +74,7 @@ export default function Header({
                   href={'/'}
                   className="text-2xl cursor-none ml-[-8px]"
                 >
-                  GBO Studio
+                  o2design
                 </StyledLink>
                 <button
                   className="common-button-style"
@@ -91,7 +91,7 @@ export default function Header({
           <div className="header-wrapper">
             <div className="container header-contents">
               <StyledLink href={'/'} className="text-2xl cursor-none">
-                GBO Studio
+                o2design
               </StyledLink>
               <div className="text-xl">
                 <button
